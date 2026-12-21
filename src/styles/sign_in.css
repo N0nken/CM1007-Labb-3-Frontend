@@ -1,0 +1,21 @@
+#sign_in_form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 300px;
+    margin: 0 auto;
+}
+
+#sign_in_form input[type="text"],
+#sign_in_form input[type="password"] {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#sign_in_form div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}

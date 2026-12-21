@@ -1,0 +1,20 @@
+li {
+    width: 75%;
+    margin-top:10px;
+}
+
+.myMessage {
+    margin-left:30px;
+    margin-right:0;
+    background-color:#B3EBF2;
+}
+
+.yourMessage {
+    margin-left:0;
+    margin-right:30px;
+    background-color:#CCCCCC;
+}
+
+#SendMessageForm {
+    
+}

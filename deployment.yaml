@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: frontend-service
+  template:
+    metadata:
+      labels:
+        app: frontend-service
+    spec:
+      containers:
+        - name: frontend-service
+          image: frontend/image:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 5173
+          env:
+            - name: HOST
+              value: "localhost"
+            - name: VITE_MESSAGES_SERVICE_URL
+              value: "http://localhost:8001"
+            - name: VITE_USER_SERVICE_URL
+              value: "http://localhost:8002"
+            - name: VITE_PATIENTS_SERVICE_URL
+              value: "http://localhost:8003"
+            - name: VITE_IMAGES_SERVICE_URL
+              value: "http://localhost:8004"
+            - name: VITE_SEARCH_SERVICE_URL
+              value: "http://localhost:8005"

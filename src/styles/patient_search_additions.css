@@ -1,0 +1,60 @@
+/* Append to the existing patient_search.css. */
+.SearchCategoryTabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.SearchCategoryTabs button {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #bcbcbc;
+    border-radius: 5px;
+    background: transparent;
+    color: #222;
+    font: inherit;
+    cursor: pointer;
+}
+
+.SearchCategoryTabs button[aria-pressed="true"] {
+    background: #d3cece;
+    font-weight: bold;
+    border-color: #777;
+}
+
+.SearchCategoryTabs button:hover {
+    background: #e2dede;
+}
+
+.DoctorActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.DoctorActions button {
+    flex: 1;
+}
+
+.DoctorActions button[aria-expanded="true"] {
+    background: #d3cece;
+    border-color: #777;
+}
+
+.DoctorDetails {
+    border-top: 1px solid #c5c5c5;
+    padding-top: 15px;
+}
+
+.DoctorDetails > h4 {
+    margin: 0 0 12px;
+}
+
+.DoctorDetails .SearchResults {
+    margin-top: 12px;
+}
+
+.SearchPopup button:focus-visible {
+    outline: 2px solid #777;
+    outline-offset: 2px;
+}

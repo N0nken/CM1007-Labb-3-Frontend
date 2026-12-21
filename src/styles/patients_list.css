@@ -1,0 +1,55 @@
+ul {
+    padding: 1px;
+}
+
+li {
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+
+    .PatientInfo {
+        display: flex;
+        justify-content: space-between;
+
+        p {
+            margin-right:10px;
+        }
+    }
+
+    .PatientLinks {
+        display: flex;
+        justify-content: space-between;
+        
+        a {
+            margin-left:10px;
+            align-content: center;
+        }
+    }
+}
+
+.PractitionerHeader {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.PatientSearchButton {
+    padding: 6px 12px;
+    border: 1px solid #bcbcbc;
+    border-radius: 4px;
+    background-color: transparent;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.PatientSearchButton:hover {
+    background-color: #e0dcdc;
+}
+
+.PatientPagination {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}

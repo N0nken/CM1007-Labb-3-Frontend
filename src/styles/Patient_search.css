@@ -1,0 +1,271 @@
+/* ==================== POPUP ==================== */
+
+.SearchPopup {
+    width: min(550px, 90vw);
+    max-height: 85vh;
+
+    margin: auto;
+    padding: 0;
+
+    border: 1px solid #c5c5c5;
+    border-radius: 12px;
+
+    background-color: #f5f3f3;
+    color: #222;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.SearchPopup::backdrop {
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.SearchPopupContent {
+    padding: 25px;
+}
+
+/* ==================== HEADER ==================== */
+
+.SearchPopupHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.SearchPopupHeader h2 {
+    margin: 0;
+}
+
+.SearchCloseButton {
+    background: transparent;
+    border: none;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    color: inherit;
+}
+
+/* ==================== FORM ==================== */
+
+.SearchForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.SearchForm label {
+    font-weight: bold;
+}
+
+.SearchCriteria,
+.SearchInput {
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid #bcbcbc;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-family: inherit;
+
+    background-color: white;
+    color: #222;
+
+    box-sizing: border-box;
+}
+
+.SearchCriteria:focus,
+.SearchInput:focus {
+    outline: 2px solid #777;
+    outline-offset: 1px;
+}
+
+/* ==================== AGE INPUTS ==================== */
+
+.SearchAgeInputs {
+    display: flex;
+    gap: 15px;
+}
+
+.SearchAgeInputs > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.SearchAgeInputs label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* ==================== SEARCH BUTTON ==================== */
+
+.SearchSubmitButton {
+    padding: 10px;
+
+    border: 1px solid #bcbcbc;
+    border-radius: 5px;
+
+    background-color: #e2dede;
+    color: #222;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.SearchSubmitButton:hover {
+    background-color: #d3cece;
+}
+
+.SearchSubmitButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ==================== RESULTS ==================== */
+
+.SearchResults {
+    margin-top: 25px;
+}
+
+.SearchResultItem {
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+    padding: 15px;
+    margin-bottom: 10px;
+
+    border: 1px solid #c5c5c5;
+    border-radius: 6px;
+}
+
+.SearchResultInfo h4 {
+    margin: 0 0 10px 0;
+}
+
+.SearchResultInfo p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.SearchResultLinks {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* ==================== PAGINATION ==================== */
+
+.SearchPagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.SearchPagination button {
+    padding: 6px 12px;
+
+    border: 1px solid #bcbcbc;
+    border-radius: 4px;
+
+    background-color: transparent;
+    color: inherit;
+
+    cursor: pointer;
+}
+
+.SearchPagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* ==================== MESSAGES ==================== */
+
+.SearchError {
+    color: #b91c1c;
+    margin-top: 15px;
+}
+
+.SearchMessage {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* ==================== SEARCH CATEGORIES ==================== */
+
+.SearchCategoryTabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.SearchCategoryTabs button {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #bcbcbc;
+    border-radius: 5px;
+    background: transparent;
+    color: #222;
+    font: inherit;
+    cursor: pointer;
+}
+
+.SearchCategoryTabs button[aria-pressed="true"] {
+    background: #d3cece;
+    font-weight: bold;
+    border-color: #777;
+}
+
+.SearchCategoryTabs button:hover {
+    background: #e2dede;
+}
+
+/* ==================== DOCTOR ACTIONS ==================== */
+
+.DoctorActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.DoctorActions button {
+    flex: 1;
+}
+
+.DoctorActions button[aria-expanded="true"] {
+    background: #d3cece;
+    border-color: #777;
+}
+
+/* ==================== DOCTOR DETAILS ==================== */
+
+.DoctorDetails {
+    border-top: 1px solid #c5c5c5;
+    padding-top: 15px;
+}
+
+.DoctorDetails > h4 {
+    margin: 0 0 12px;
+}
+
+.DoctorDetails .SearchResults {
+    margin-top: 12px;
+}
+
+.SearchPopup button:focus-visible {
+    outline: 2px solid #777;
+    outline-offset: 2px;
+}

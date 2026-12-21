@@ -1,0 +1,83 @@
+ul {
+    list-style-type: none;
+}
+
+li {
+    border-color: #C7BEBA;
+    border-radius: 5px;
+    border-width: 2px;
+    border-style: solid;
+    padding: 10px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.NoteList {
+    li {
+        div {
+            display: flex;
+            justify-content: space-between;
+        }
+    }
+}
+
+#ConditionsList {
+    li {
+        background-color: #FADADD;
+
+        div {
+            display: flex;
+            justify-content: space-between;
+        }
+        width:auto;
+    }
+}
+
+#NotesList {
+    li {
+        background-color: #D0F0C0;
+        width:auto;
+    }
+}
+
+#EncountersList {
+    li {
+        width:auto;
+        background-color: #B3EBF2;
+    }
+}
+
+#ObservationsList {
+    li {
+        background-color: #FFEE8C;
+        width:auto;
+    }
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px 15px;
+    align-items: center;
+}
+
+.form-grid label {
+    text-align: right;
+}
+
+.form-grid input {
+    width: 100%;
+    box-sizing: border-box;
+}
+.form-grid-submit {
+    grid-column: span 2;
+}
+
+#Header {
+    display:flex;
+    justify-content: space-between;
+    width: 100%;
+    margin:0;
+}

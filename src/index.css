@@ -1,0 +1,16 @@
+body {
+    background-color:#F2F0EF;
+}
+
+.content {
+    background-color: #F2F0EF;
+    border-color: #C7BEBA;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    margin: auto;
+    min-width: 500px;
+    max-width: 30%;
+    min-height: 100%;
+    padding: 20px;
+}
